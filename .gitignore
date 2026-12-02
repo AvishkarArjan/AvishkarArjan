@@ -1,6 +1,0 @@
-# CV source PDF — local reference only, never publish
-avishkar_cv*.pdf
-
-# Jekyll local build artifacts
-_site/
-.jekyll-cache/
